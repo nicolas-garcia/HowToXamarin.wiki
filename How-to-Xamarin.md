@@ -1,5 +1,3 @@
-# How to Xamarin
-
 A bunch of useful resources for Xamarin development.
 
 ### Frameworks which fit well with Xamarin.Forms
