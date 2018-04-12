@@ -14,6 +14,21 @@
     - Uninstall `Mono Shared Runtime` package from the device
     - Uninstall the application from the device
 
+- Unable to rebuild although I changed nothing!
+    #### Problem:
+    I'm not able to rebuild the application, but I changed nothing in the code!
+
+    #### Solution 1:
+    1. Clean the solution
+    1. Rebuild the entire solution
+
+    #### Solution 2:
+    1. Clean the solution
+    1. Close Visual Studio
+    1. Delete all `bin`and `obj` folders in projects folders
+    1. Start Visual Studio
+    1. Rebuild the solution
+
 - Xamarin.Messaging error while building on iOS
     #### Problem
 
