@@ -1,0 +1,5 @@
+- [Home page](https://github.com/nicolas-garcia/HowToXamarin/wiki)
+- [Tips](https://github.com/nicolas-garcia/HowToXamarin/wiki/Tips-for-development)
+- [Troubleshoot](https://github.com/nicolas-garcia/HowToXamarin/wiki/Troubleshooting)
+- [Create a background service [FR]](https://github.com/nicolas-garcia/HowToXamarin/wiki/Create-a-background-service-%5BFRENCH%5D)
+- [Use Azure Notification Hub](https://github.com/nicolas-garcia/HowToXamarin/wiki/Azure-Notification-Hub-integration-in-Xamarin.Forms)
