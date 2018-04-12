@@ -1,5 +1,3 @@
-### How to integrate Push notifications from Azure Notification Hub in your Xamarin.Forms application
-
 First, I recommend you to use this [Xamarin plugin](https://github.com/CrossGeeks/PushNotificationPlugin/blob/master/docs/GettingStarted.md).  
 
 Follow the Getting Started documentation, then you should be able to receive notification from APNS (Apple Push Notification Service) and FCM (Firebase Cloud Messaging) but still not ANH (Azure Notification Hub). 
